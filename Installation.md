@@ -27,3 +27,8 @@ In this guide, you'll learn how to install PHP on your existing webpage using [W
 Enter_Your_PHP_Script_HERE
  }
 ```
+<br>
+**Step 4**. Replace the "edit-me" on the three sections of PHP code above with the name you want to use. Make sure you replace all three sections with the same naming format.
+<br>
+**Step 5**. Edit the "**Enter_Your_PHP_Script_HERE**" and paste in the PHP script you want to use here.<be>
+**Please note**; When you paste your PHP script in this section you need to remove the **<?PHP** and **?>** elements from the script since WordPress already uses PHP it won't let you save the changes unless you remove those completely from the script.
