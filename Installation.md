@@ -145,8 +145,15 @@ Enter_Your_PHP_Script_HERE
 # Frequently Asked Questions (F.A.Q)<br>
 **Question:** It won't let me save the PHP script on the theme editor page. It's giving me a syntax error, please help!<br>
 **Answer:** This is because you can't have the < ? PHP and ?> tags at the bottom and top of the PHP script you paste in. Removing those tags should resolve the syntax error completely.<br>
+![PHP TAG](https://imgur.com/UdCdAjG.png)
 
 <br>
 
 **Question:** How do I only add certain elements instead of displaying all of the elements?<br>
 **Answer:** At the very bottom of the PHP script that is posted above, see where it says "echo server name: $Text". You would replace that with whatever you want to be displayed for that shortcode tag. So if you want online players displayed you would remove all the other "echos" and only add the one you want adding for that shortcode. You can create multiple different shortcode options each using their own data. You have a full list of data that can be used inside the PHP script that you can select from.<br>
+
+```php
+	echo "Server Type: $serverType<br>"; // This displays the server type (You can change this to any PHP variable listed inside your PHP script.)
+        echo "Server ID: $serverId<br>"; // This displays the server ID number (You can change this to any PHP variable listed inside your PHP script.)
+        echo "Server Name: $serverName<br>"; // This displays the server display name (You can change this to any PHP variable listed inside your PHP script.)
+```
