@@ -134,4 +134,11 @@ Enter_Your_PHP_Script_HERE
         echo "Server Name: $serverName<br>";
  }
 ```
+
 <br>
+
+**Step 6.** Save the changes and head over to edit a web page.
+<br>
+**Step 7.** Add the "Shortcodes Ultimate" widget to your webpage.
+![Step 7 Tutorial](https://i.imgur.com/uHpYq3m.png)
+![Step 7 Tutorial Extra](https://imgur.com/Va4Y7hB.png)
