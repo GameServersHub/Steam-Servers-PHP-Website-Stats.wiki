@@ -7,3 +7,5 @@ Welcome to the installation wiki page on this page you'll learn how to efficient
 
 ***
 In this guide, you'll learn how to install PHP on your existing webpage using [WordPress](https://wordpress.com/) software.
+
+**Step 1.** Head over to "[https://wordpress.org/plugins/shortcodes-ultimate/](https://wordpress.org/plugins/shortcodes-ultimate/)" and download the WordPress plugin to install on your website.
